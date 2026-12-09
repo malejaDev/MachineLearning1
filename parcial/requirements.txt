@@ -9,3 +9,4 @@ seaborn>=0.12
 matplotlib>=3.6
 # Para la CNN y la LSTM (y para que el tablero cargue esos modelos)
 tensorflow>=2.12
+emoji==2.16.0
