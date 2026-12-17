@@ -14,6 +14,7 @@ Aquí se guardan las entregas de la materia. Cada una tiene su carpeta y su READ
 | --- | --- |
 | [tarea1](tarea1/) | Tarea 1. Exploración de datos, PCA, regresión y productos de Amazon. El detalle de cada punto está en su README. |
 | [parcial](parcial/) | Parcial. Simulador de anuncios de electrodomésticos: una CNN clasifica la imagen, una LSTM y una regresión logística clasifican el texto, y un Random Forest estima si el post superará la tasa de interacción de su cuenta. El enunciado está en [ENUNCIADO.md](parcial/ENUNCIADO.md). El desarrollo va en [notebooks/parcial.ipynb](parcial/notebooks/parcial.ipynb). |
+| [tarea2](tarea2/) | Tarea 2. Gradiente descendente y clasificación de texto de contratos SECOP II. El detalle de la estructura está en su README. |
 
 ## Cómo se organiza cada entrega
 
@@ -23,6 +24,14 @@ La Tarea 1 tiene esta forma:
 - `docs/` guarda el documento de la entrega y las tablas.
 - `src/notebook/` guarda el notebook que reproduce el análisis.
 - `src/notebook/data/` guarda los datos que el notebook lee desde su carpeta. En la tarea 1 están las caras y el archivo de productos de Amazon.
+
+La Tarea 2 sigue el enunciado:
+
+- `README.md` dice qué hay en esa carpeta.
+- `doc/` guarda el enunciado, el documento de respuestas, las interpretaciones y los gráficos.
+- `src/notebook/` guarda los notebooks y el código.
+- `src/notebook/data/` guarda los CSV de las dos competencias de Kaggle.
+- `senal.wav` es el audio del punto 1.5 y queda en la carpeta de la tarea.
 
 El parcial trae la estructura del proyecto del curso:
 
