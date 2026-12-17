@@ -17,22 +17,19 @@ La carpeta se llama `tarea2`, igual que `tarea1`. Dentro quedan `doc` y `src`, c
 ## Qué hay
 
 - [Tarea2_gradiente_NLP_BigData_2026.pdf](doc/Tarea2_gradiente_NLP_BigData_2026.pdf): enunciado de la entrega.
-- `doc/`: aquí va el documento con las respuestas, las interpretaciones y los gráficos. Las figuras de apoyo quedan en `doc/figuras/`.
-- `src/notebook/`: notebooks y código. Se ejecutan desde esa carpeta.
-- `src/notebook/data/senal/`: `train.csv` y `test.csv` de la competencia *Descubrir senal sonido 2026*.
-- `src/notebook/data/secop/`: `train.csv` y `test.csv` de la competencia *Clasificar contratos SECOP II 2026*.
-- `src/submissions/`: archivos enviados a Kaggle.
-- `senal.wav`: audio del punto 1.5. Se genera al ejecutar el notebook y se guarda en esta carpeta.
+- [Tarea2_gradiente_NLP_BigData_2026.docx](doc/Tarea2_gradiente_NLP_BigData_2026.docx): documento de respuestas. El punto 1 ya está escrito ahí.
+- `doc/figuras/`: gráficas del punto 1. El notebook de la señal las vuelve a guardar en esa carpeta al ejecutarse.
+- `src/notebook/01_gradiente_descendente.ipynb`: puntos 1.2 a 1.5. Se ejecuta desde `src/notebook/`.
+- `src/notebook/02_clasificacion_secop.ipynb`: puntos 2.1 a 2.6. El archivo ya está creado; el desarrollo va en ese notebook.
+- `src/notebook/data/senal/`: `train.csv`, `test.csv` y `sample_submission.csv` de *Descubrir senal sonido 2026*.
+- `src/notebook/data/secop/`: `train.csv`, `test.csv` y `sample_submission.csv` de *Clasificar contratos SECOP II 2026*.
+- `src/submissions/senal/submission.csv`: predicciones del punto 1.5, formato `example_id,TARGET`.
+- `senal.wav`: audio del punto 1.5. El notebook lo guarda en esta carpeta.
 - [requirements.txt](requirements.txt): dependencias de Python.
-
-Los notebooks previstos son:
-
-- `src/notebook/01_gradiente_descendente.ipynb`: puntos 1.1 a 1.5.
-- `src/notebook/02_clasificacion_secop.ipynb`: puntos 2.1 a 2.6.
 
 ## Datos
 
-Las dos competencias de Kaggle son restringidas. Hay que unirse con el enlace de invitación del enunciado y descargar los CSV en las carpetas de datos.
+Las dos competencias de Kaggle son restringidas. Los CSV ya están en `src/notebook/data/senal/` y `src/notebook/data/secop/`. El enlace de invitación de cada una está en el enunciado.
 
 | Competencia | Archivos | Métrica | Envío |
 | --- | --- | --- | --- |
@@ -60,12 +57,12 @@ Cada gráfico y cada tabla lleva una interpretación de 2 a 4 líneas.
 
 | Punto | Qué cubre | Estado |
 | --- | --- | --- |
-| 1.1 | Derivadas parciales de la pérdida respecto a \(a\), \(b\), \(c\) y \(d\). | Pendiente |
-| 1.2 | Gradiente descendente por mini-lotes, sin librerías. | Pendiente |
-| 1.3 | Función aprendida en los epochs 10, 400, 1000 y 2000, tabla de parámetros y curva de pérdida. | Pendiente |
-| 1.4 | Tres learning rates y comparación de las curvas de pérdida. | Pendiente |
-| 1.5 | Extrapolación, `senal.wav`, envío a Kaggle y captura del leaderboard. | Pendiente |
-| 2.1 | Exploración: vocabulario, ley de Zipf, hapax, longitud, clases y duplicados. | Pendiente |
+| 1.1 | Derivadas parciales de la pérdida respecto a \(a\), \(b\), \(c\) y \(d\). | Escrito en el documento |
+| 1.2 | Gradiente descendente por mini-lotes, sin librerías. | En el notebook de la señal |
+| 1.3 | Función aprendida en los epochs 10, 400, 1000 y 2000, tabla de parámetros y curva de pérdida. | En el notebook de la señal y en `doc/figuras/` |
+| 1.4 | Tres learning rates y comparación de las curvas de pérdida. | En el notebook de la señal y en `doc/figuras/` |
+| 1.5 | Extrapolación, `senal.wav`, archivo de envío y captura del leaderboard. | Audio y `submission.csv` listos. Falta la captura del puntaje público |
+| 2.1 | Exploración: vocabulario, ley de Zipf, hapax, longitud, clases y duplicados. | Pendiente. Los CSV ya están en `data/secop/` |
 | 2.2 | Stop words del dominio y palabras más y menos informativas. | Pendiente |
 | 2.3 | TF-IDF con numpy y pandas, verificación contra sklearn y fuga de información. | Pendiente |
 | 2.4 | Regresión logística, random forest sobre SVD truncado y LSTM o GRU bidireccional. | Pendiente |
@@ -82,15 +79,31 @@ tarea2/
 ├── senal.wav
 ├── doc/
 │   ├── Tarea2_gradiente_NLP_BigData_2026.pdf
+│   ├── Tarea2_gradiente_NLP_BigData_2026.docx
 │   └── figuras/
+│       ├── 1_2_senal_entrenamiento.png
+│       ├── 1_2_senal_suavizada.png
+│       ├── 1_3_evolucion_funcion.png
+│       ├── 1_3_curva_perdida.png
+│       ├── 1_3_tendencia_perdida.png
+│       ├── 1_4_learning_rates.png
+│       └── 1_5_extrapolacion.png
 └── src/
     ├── notebook/
-│   ├── 01_gradiente_descendente.ipynb
-│   ├── 02_clasificacion_secop.ipynb
+    │   ├── 01_gradiente_descendente.ipynb
+    │   ├── 02_clasificacion_secop.ipynb
     │   └── data/
     │       ├── senal/
+    │       │   ├── train.csv
+    │       │   ├── test.csv
+    │       │   └── sample_submission.csv
     │       └── secop/
+    │           ├── train.csv
+    │           ├── test.csv
+    │           └── sample_submission.csv
     └── submissions/
+        └── senal/
+            └── submission.csv
 ```
 
-`senal.wav` y los dos notebooks aparecen en el árbol como destino de la entrega. Se crean al desarrollar los puntos.
+Los envíos de SECOP quedan en `src/submissions/secop/` cuando se generen, uno por algoritmo.
