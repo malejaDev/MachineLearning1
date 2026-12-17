@@ -85,8 +85,8 @@ tarea2/
 │   └── figuras/
 └── src/
     ├── notebook/
-    │   ├── 01_gradiente_descendente.ipynb
-    │   ├── 02_clasificacion_secop.ipynb
+│   ├── 01_gradiente_descendente.ipynb
+│   ├── 02_clasificacion_secop.ipynb
     │   └── data/
     │       ├── senal/
     │       └── secop/
