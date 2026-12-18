@@ -1,0 +1,16 @@
+Categoría,Precisión,Recall,F1,Soporte
+agropecuario,0.0,0.0,0.0,504
+construccion_mantenimiento,0.0,0.0,0.0,697
+editorial_diseno_publicidad,0.0,0.0,0.0,625
+educacion_formacion,0.0,0.0,0.0,699
+equipo_medico,0.0,0.0,0.0,416
+equipos_ti_telecom,0.0,0.0,0.0,702
+financieros_seguros,0.0,0.0,0.0,705
+gestion_administrativa,0.19139411657226385,1.0,0.3212943792653938,2095
+ingenieria_ti_investigacion,0.0,0.0,0.0,704
+medio_ambiente,0.0,0.0,0.0,707
+politica_civica_comunitaria,0.0,0.0,0.0,587
+salud,0.0,0.0,0.0,674
+servicios_publicos,0.0,0.0,0.0,445
+transporte_logistica,0.0,0.0,0.0,693
+viajes_alimentacion_eventos,0.0,0.0,0.0,693
