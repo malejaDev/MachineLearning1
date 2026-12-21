@@ -1,3 +1,3 @@
 Archivo,Modelo,Entrenamiento,F1 macro validación,F1 macro público
-submission_optimizacion_train80.csv,Ensamble,43783,0.7578245343835396,
-submission_optimizacion_train100.csv,Ensamble,54729,,
+submission_optimizacion_train80.csv,Ensamble,43783,0.7578245343835396,0.75888
+submission_optimizacion_train100.csv,Ensamble,54729,,0.76682
