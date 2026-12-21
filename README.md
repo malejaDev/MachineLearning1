@@ -14,7 +14,7 @@ Aquí se guardan las entregas de la materia. Cada una tiene su carpeta y su READ
 | --- | --- |
 | [tarea1](tarea1/) | Tarea 1. Exploración de datos, PCA, regresión y productos de Amazon. El detalle de cada punto está en su README. |
 | [parcial](parcial/) | Parcial. Simulador de anuncios de electrodomésticos: una CNN clasifica la imagen, una LSTM y una regresión logística clasifican el texto, y un Random Forest estima si el post superará la tasa de interacción de su cuenta. El enunciado está en [ENUNCIADO.md](parcial/ENUNCIADO.md). El desarrollo va en [notebooks/parcial.ipynb](parcial/notebooks/parcial.ipynb). |
-| [tarea2](tarea2/) | Tarea 2. Gradiente descendente y clasificación de texto de contratos SECOP II. El punto 1 está en [01_gradiente_descendente.ipynb](tarea2/src/notebook/01_gradiente_descendente.ipynb). El punto 2 empieza en [02_clasificacion_secop.ipynb](tarea2/src/notebook/02_clasificacion_secop.ipynb). El detalle está en su README. |
+| [tarea2](tarea2/) | Tarea 2. Gradiente descendente de una señal y clasificación de contratos SECOP II. El punto 1 está en [01_gradiente_descendente.ipynb](tarea2/src/notebook/01_gradiente_descendente.ipynb). El punto 2 está en [02_clasificacion_secop.ipynb](tarea2/src/notebook/02_clasificacion_secop.ipynb). Las respuestas y los puntajes públicos están en el PDF de `tarea2/doc/`. El detalle está en su README. |
 
 ## Cómo se organiza cada entrega
 
@@ -27,10 +27,11 @@ La Tarea 1 tiene esta forma:
 
 La Tarea 2 sigue el enunciado:
 
-- `README.md` dice qué hay en esa carpeta y el avance de cada punto.
-- `doc/` guarda el enunciado en PDF, el documento de respuestas en DOCX y las gráficas en `doc/figuras/`.
+- `README.md` dice qué hay en esa carpeta, los puntajes registrados y el avance de cada punto.
+- `doc/` guarda el PDF con el enunciado, las respuestas y las interpretaciones. Las gráficas del punto 1 están en `doc/figuras/`.
 - `src/notebook/` guarda los dos notebooks. Se ejecutan desde esa carpeta.
 - `src/notebook/data/senal/` y `src/notebook/data/secop/` guardan los CSV de las dos competencias.
+- `src/notebook/resultados/secop/` guarda las métricas y los envíos de SECOP.
 - `src/submissions/senal/submission.csv` es el envío del punto 1.5.
 - `senal.wav` es el audio del punto 1.5 y queda en la carpeta de la tarea.
 
